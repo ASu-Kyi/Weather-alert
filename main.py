@@ -3,8 +3,8 @@ import requests
 API_KEY = "2f74d5875601fb228ee76279f956ad8f"
 
 parameters = {
-    "lat":  53.726669,
-    "lon": -127.647621,
+    "lat":  41.786510,
+    "lon": -86.362541,
     "appid": API_KEY,
     "cnt": 4
 }
